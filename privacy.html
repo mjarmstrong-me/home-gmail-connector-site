@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>Privacy policy</h1>
-<p><a href="./">Home Gmail Connector</a> · Last updated 12 December 2026</p>
+<p><a href="./">Home Gmail Connector</a> · Last updated 13 December 2026</p>
 
 <p>Home Gmail Connector is a private tool run by Michael Armstrong for his family's own
 Gmail accounts. Only family members he has personally set up can use it.</p>
@@ -25,14 +25,18 @@ Gmail accounts. Only family members he has personally set up can use it.</p>
 <p>When a mailbox owner signs in with Google and approves access, the tool can:</p>
 <ul>
   <li>search and read the messages, labels and drafts in that Gmail account;</li>
-  <li>create, update and delete drafts in that account.</li>
+  <li>create, update and delete drafts in that account;</li>
+  <li>if the owner also approves calendar access, read the calendars and events in that
+      Google account.</li>
 </ul>
-<p>It cannot send mail, delete mail, change labels or settings, or download attachments.</p>
+<p>It cannot send mail, delete mail, change labels or settings, or download attachments.
+It cannot create, change or delete calendar events, or answer invitations.</p>
 
 <h2>How the data is used</h2>
-<p>Mail is read only when the family's AI assistant (Claude, made by Anthropic) is asked to
-do something that needs it, such as finding a message or preparing a draft reply. The
-content of the messages involved is passed to that assistant to carry out the request.
+<p>Mail and calendar entries are read only when the family's AI assistant (Claude, made by
+Anthropic) is asked to do something that needs them, such as finding a message, preparing
+a draft reply or checking a date. The content of the messages or events involved is
+passed to that assistant to carry out the request.
 It is not used for advertising, not sold, and not shared with anyone else.</p>
 
 <h2>What is stored</h2>
@@ -40,10 +44,10 @@ It is not used for advertising, not sold, and not shared with anyone else.</p>
   <li><strong>Sign-in token.</strong> An encrypted Google token for each account is kept on a
       home server owned by the family, so the owner does not have to sign in every time.</li>
   <li><strong>Activity log.</strong> The time, the type of action, the account, a message or
-      draft identifier and whether it succeeded. The log never contains message content,
-      subjects or correspondents' addresses.</li>
-  <li><strong>Mail content.</strong> Not stored by the tool. It is fetched from Gmail when
-      needed and passed on to the assistant for that request.</li>
+      draft identifier and whether it succeeded. The log never contains message or event
+      content, subjects or correspondents' addresses.</li>
+  <li><strong>Mail and calendar content.</strong> Not stored by the tool. It is fetched from
+      Google when needed and passed on to the assistant for that request.</li>
 </ul>
 
 <h2>Google user data</h2>
